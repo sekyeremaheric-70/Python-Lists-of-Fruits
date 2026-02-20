@@ -1,0 +1,1 @@
+# python Lists # List stores muLtipLe vaLues in one variable fruit=("mango","tomatoes",banana",) # print whole list print(fruits) # access item in List print (fruits [0]) print (fruits [1] ) #change an item in List fruits [1] = "appLe" print (fruits) add An item in list fruits. append ("orange")
